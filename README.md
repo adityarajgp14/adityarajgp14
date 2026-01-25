@@ -1,5 +1,20 @@
-# 💫 About Me:
-👨‍💻 About Me<br><br>🔭 I’m currently working on:<br>SQL-based data analytics projects, including retail sales and music store analysis, to extract business insights.<br><br>👯 I’m looking to collaborate on:<br>Data analytics projects involving SQL, Excel, dashboards, and beginner-friendly data science work.<br><br>🤝 I’m looking for help with:<br>Advanced SQL queries, data visualization (Power BI / Tableau), and real-world analytics case studies.<br><br>🌱 I’m currently learning:<br>Data Analytics, SQL optimization, Excel for analysis, and Python fundamentals.<br><br>💬 Ask me about:<br>SQL queries, data cleaning, business insights from data, and beginner data analytics projects.<br><br>⚡ Fun fact:<br>I enjoy turning raw data into meaningful insights and dashboards 📊
+Currently working on:
+Business analytics and retail market research projects using SQL and Excel to analyze sales performance, customer behavior, and demand trends, and translate data into actionable business insights.
+
+Open to collaborate on:
+Business analytics, market research, and data analysis projects involving SQL, Excel, dashboards, and business reporting to solve real-world business problems.
+
+Looking to improve:
+Advanced SQL techniques, data visualization using Power BI, and applying analytics frameworks to real-world business and market research case studies.
+
+Currently learning:
+Business analytics methodologies, SQL optimization, Excel for analysis and reporting, and Python fundamentals for data analysis.
+
+Ask me about:
+Retail and customer analytics, SQL-based data analysis, data cleaning, exploratory analysis, and converting data into clear, business-friendly insights and documentation.
+
+Fun fact:
+I enjoy transforming raw data into structured insights and business stories that support better decision-making 📊
 
 
 ## 🌐 Socials:
